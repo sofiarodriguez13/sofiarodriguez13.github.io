@@ -1,0 +1,153 @@
+
+body{
+	font-family: 'Catamaran', sans-serif;
+	color: var;
+}
+
+h1, h2, h3, h4, h5{
+	font-weight: 700;
+}
+
+p{
+	color: var;
+	font-size: 14px;
+}
+
+
+.navbar-nav .nav-link{
+	color: var;
+	font-weight: 500;
+	margin-left: 15px;
+	transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+	color: var;
+}
+
+
+
+.hero{
+	margin-top: 0;
+}
+
+.hero .container,
+.cta .container{
+	width: 100%;
+	max-width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.hero .carousel,
+.hero .carousel-inner,
+.hero .carousel-item,
+.hero .carousel-item img{
+	width: 100%;
+}
+
+.hero .carousel-item img{
+	display: block;
+}
+
+.carousel-caption{
+	top: 50%;
+	transform: translateY(-50%);
+	bottom: auto;
+}
+
+.carousel-caption h1{
+	font-size: 48px;
+	color: #fff;
+}
+
+.carousel-caption p{
+	color: #fff;
+	margin: 10px 0 20px;
+}
+
+.carousel-caption .btn{
+	padding: 10px 25px;
+	border-radius: 30px;
+}
+
+
+
+.intro{
+	padding: 60px 0;
+	text-align: center;
+}
+
+.intro-box{
+	padding: 15px;
+}
+
+.intro-box img{
+	margin-bottom: 15px;
+}
+
+.intro-box h3{
+	font-size: 18px;
+	margin-bottom: 10px;
+}
+
+
+.services{
+	padding: 60px 0;
+	text-align: center;
+}
+
+.service-box{
+	padding: 20px;
+}
+
+.service-box img{
+	margin-bottom: 15px;
+	width: 80px;
+}
+
+.service-box h4{
+	font-size: 16px;
+	margin-bottom: 10px;
+}
+
+
+.cta{
+	padding: 60px 0;
+}
+
+
+.cta-box h2{
+	font-size: 28px;
+	margin-bottom: 15px;
+}
+
+.cta-box p{
+	color: #fff;
+	margin-bottom: 20px;
+}
+
+.cta-box .btn{
+	border-radius: 30px;
+	padding: 10px 25px;
+}
+
+
+.clients{
+	padding: 40px 0;
+	text-align: center;
+}
+
+.client-box{
+	padding: 20px;
+}
+
+.client-box img{
+	max-width: 120px;
+	opacity: 0.7;
+	transition: 0.3s;
+}
+
+.client-box img:hover{
+	opacity: 1;
+}
